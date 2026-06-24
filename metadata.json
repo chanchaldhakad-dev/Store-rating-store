@@ -1,0 +1,6 @@
+{
+  "name": "Store Rating System",
+  "description": "A comprehensive full-stack Store Rating System built for an internship coding challenge, featuring role-based access control, store and user management, and dynamic rating submissions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

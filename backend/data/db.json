@@ -1,0 +1,128 @@
+{
+  "users": [
+    {
+      "id": "usr_admin_1",
+      "name": "System Administrator Account",
+      "email": "admin@store-rating.com",
+      "passwordHash": "$2b$10$NGs2cwBnInXDP0NoJU5xu.eQ1JkLLI49CB0llacW7x1GKd5GFynb2",
+      "address": "Global System Admin Headquarters, Suite 100, California",
+      "role": "admin",
+      "createdAt": "2026-06-24T05:22:22.333Z"
+    },
+    {
+      "id": "usr_owner_1",
+      "name": "Alexander John Storeowner",
+      "email": "owner1@store-rating.com",
+      "passwordHash": "$2b$10$NGs2cwBnInXDP0NoJU5xu.eQ1JkLLI49CB0llacW7x1GKd5GFynb2",
+      "address": "123 Store Owner Lane, Market District, San Francisco",
+      "role": "store_owner",
+      "createdAt": "2026-06-24T05:22:22.333Z"
+    },
+    {
+      "id": "usr_owner_2",
+      "name": "Christopher Michael Owner",
+      "email": "owner2@store-rating.com",
+      "passwordHash": "$2b$10$NGs2cwBnInXDP0NoJU5xu.eQ1JkLLI49CB0llacW7x1GKd5GFynb2",
+      "address": "456 Store Owner Blvd, Shopping District, Los Angeles",
+      "role": "store_owner",
+      "createdAt": "2026-06-24T05:22:22.333Z"
+    },
+    {
+      "id": "usr_user_1",
+      "name": "Jonathan David NormalUser",
+      "email": "user1@store-rating.com",
+      "passwordHash": "$2b$10$NGs2cwBnInXDP0NoJU5xu.eQ1JkLLI49CB0llacW7x1GKd5GFynb2",
+      "address": "789 Regular Customer Road, Resident Zone, San Diego",
+      "role": "user",
+      "createdAt": "2026-06-24T05:22:22.333Z"
+    },
+    {
+      "id": "usr_user_2",
+      "name": "Elizabeth Susan NormalUser",
+      "email": "user2@store-rating.com",
+      "passwordHash": "$2b$10$NGs2cwBnInXDP0NoJU5xu.eQ1JkLLI49CB0llacW7x1GKd5GFynb2",
+      "address": "101 Shoppers Avenue, Commercial Area, Seattle",
+      "role": "user",
+      "createdAt": "2026-06-24T05:22:22.333Z"
+    },
+    {
+      "name": "Chanchal Dhakad salitra ",
+      "email": "chanchaldhakad37@gmail.com",
+      "passwordHash": "$2b$10$KAQUDb.vN7pDYP7JAYyvbuzUsXbbkNKRYtDuizV2EK7mThUEqMsFe",
+      "address": "Balaji balakchand complex jayrampur colony near Collectrate office indore",
+      "role": "user",
+      "id": "usr_4m8xevheq",
+      "createdAt": "2026-06-24T05:23:41.151Z"
+    }
+  ],
+  "stores": [
+    {
+      "id": "str_store_1",
+      "name": "Premium Electronics Emporium",
+      "email": "electronics@emporium.com",
+      "address": "Building B, Tech Plaza, Downtown Area, San Francisco",
+      "ownerId": "usr_owner_1",
+      "createdAt": "2026-06-24T05:22:22.333Z"
+    },
+    {
+      "id": "str_store_2",
+      "name": "Organic Fresh Groceries",
+      "email": "contact@organicfresh.com",
+      "address": "Green Market Square, Eco Valley, Los Angeles",
+      "ownerId": "usr_owner_2",
+      "createdAt": "2026-06-24T05:22:22.333Z"
+    },
+    {
+      "id": "str_store_3",
+      "name": "Elite Fashion Boutique",
+      "email": "fashion@eliteboutique.com",
+      "address": "Luxury Retail Avenue, Fashion District, New York",
+      "ownerId": "usr_owner_1",
+      "createdAt": "2026-06-24T05:22:22.333Z"
+    }
+  ],
+  "ratings": [
+    {
+      "id": "rat_1",
+      "userId": "usr_user_1",
+      "storeId": "str_store_1",
+      "rating": 5,
+      "createdAt": "2026-06-24T05:22:22.333Z"
+    },
+    {
+      "id": "rat_2",
+      "userId": "usr_user_2",
+      "storeId": "str_store_1",
+      "rating": 4,
+      "createdAt": "2026-06-24T05:22:22.333Z"
+    },
+    {
+      "id": "rat_3",
+      "userId": "usr_user_1",
+      "storeId": "str_store_2",
+      "rating": 4,
+      "createdAt": "2026-06-24T05:22:22.333Z"
+    },
+    {
+      "id": "rat_7rm14uveh",
+      "userId": "usr_4m8xevheq",
+      "storeId": "str_store_1",
+      "rating": 1,
+      "createdAt": "2026-06-24T05:24:07.335Z"
+    },
+    {
+      "id": "rat_vh093rxqp",
+      "userId": "usr_4m8xevheq",
+      "storeId": "str_store_2",
+      "rating": 1,
+      "createdAt": "2026-06-24T05:24:10.086Z"
+    },
+    {
+      "id": "rat_nt6t88x6r",
+      "userId": "usr_4m8xevheq",
+      "storeId": "str_store_3",
+      "rating": 1,
+      "createdAt": "2026-06-24T05:24:11.775Z"
+    }
+  ]
+}
